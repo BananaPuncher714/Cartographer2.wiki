@@ -1,4 +1,3 @@
-# FAQ
 ### Is Cartographer compatible with other map plugins?
 * Yes, in-game minimaps will not affect other map plugins since Cartographer uses only certain map ids.
 
