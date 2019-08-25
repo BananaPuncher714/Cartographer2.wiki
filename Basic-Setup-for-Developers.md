@@ -40,6 +40,7 @@ minimap.registerLocalCursorProvider( new LocalCursorProvider() {
     }
 } );
 ```
+![local cursor demo](https://i.imgur.com/TOqnLdG.png)  
 The `MapCursor` is a bukkit object and can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/map/MapCursor.html). The `MapUtil#getDirection` method is a utility class to convert degrees into a byte for the `MapCursor` constructor.
 
 As for the WorldCursorProvider, you can create them like so:
@@ -58,6 +59,7 @@ minimap.registerWorldCursorProvider( new WorldCursorProvider() {
     }
 } );
 ```
+![world cursor demonstration](https://i.imgur.com/YjqN2E1.png)  
 This will detect all entities near the player and show them on the map as blue pointers.
 
 ## Creating pixels
@@ -79,10 +81,11 @@ minimap.registerPixelProvider( new MapPixelProvider() {
     }
 } );
 ```
+![map pixel demonstration](https://i.imgur.com/wWx1vju.png)  
 This will create a semi transparent gradient across the entire minimap.
 
 ## Events
-Cartographer 2 adds 2 events for whenever chunks get loaded, the `ChunkProcessedEvent` and the subclass `ChunkLoadedEvent`. The `ChunkProcessedEvent` is called whenever a chunk gets processed and stored in memory while the `ChunkLoadedEvent` is only called whenever a chunk has been loaded from file. You can access the `ChunkData` and modify the data, but it is not recommended unless you know what you are doing. Additionally, you can access the `MapDataCache` of a minimap and set a `ChunkNotifier`, which listens for chunk loading directly or set a `ChunkDataProvider`, which is what processes raw ChunkSnapshots and converts it into a `ChunkData` object.
+Cartographer 2 adds two events for whenever chunks get loaded, the `ChunkProcessedEvent` and the subclass `ChunkLoadedEvent`. The `ChunkProcessedEvent` is called whenever a chunk gets processed and stored in memory while the `ChunkLoadedEvent` is only called whenever a chunk has been loaded from file. You can access the `ChunkData` and modify the data, but it is not recommended unless you know what you are doing. Additionally, you can access the `MapDataCache` of a minimap and set a `ChunkNotifier`, which listens for chunk loading directly or set a `ChunkDataProvider`, which is what processes raw ChunkSnapshots and converts it into a `ChunkData` object.
 
 ## MapSettings
 You can edit the settings of a minimap through their `MapSettings`, which allows you to change options such as rotation, and zoom management.
