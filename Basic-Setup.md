@@ -33,3 +33,10 @@ allowed-zooms:
 - SIXTEEN
 ```
 The minimap config can be found inside your `/plugins/Cartographer2/maps/<id>/` folder. 
+
+## Permissions
+* `cartographer.admin` - Allows the player to run the commands
+
+## Commands
+* `/cartographer create <id>` - Create a new minimap with the given id
+* `/cartographer get <id>` - Get an item for the minimap with the given id
