@@ -1,4 +1,5 @@
 # Where to get started
+Cartographer 2 is always expanding and may change in the future! Be sure to check back on this page for any reference!
 ## Creating a minimap
 Once you have Cartographer 2 installed, go into your game and run the command `/cartographer create <id>` where `<id>` is an id you chose to identify your minimap. It should send you a success message saying a minimap with your id has been created and registered.
 
