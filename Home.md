@@ -8,4 +8,4 @@ Find the official plugin page [here](https://www.spigotmc.org/resources/cartogra
 * [FAQ](https://github.com/BananaPuncher714/Cartographer2/wiki/FAQ)
 
 ## For developers
-* Where do I start?
+* [Where do I start?](https://github.com/BananaPuncher714/Cartographer2/wiki/Basic-Setup-for-Developers)
