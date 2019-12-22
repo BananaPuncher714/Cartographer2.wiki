@@ -4,6 +4,7 @@ The module system is a way for developers to create "modules", or plugins for Ca
 
 ## Cool, so where do I download these?
 Currently, there isn't a public collection available.
+* [EventDisplay](https://github.com/BananaPuncher714/UpdateDisplayModule)
 
 ## I'm a developer. How do I make one of these modules?
 * [How to make a module](https://github.com/BananaPuncher714/Cartographer2/wiki/How-to-make-a-Module)
