@@ -3,7 +3,7 @@
 The module system is a way for developers to create "modules", or plugins for Cartographer2. This allows server owners to add exactly what features they want, and avoid having to include unnecessary bits and pieces. Installing a module is extremely simple. Drop the jar or zip in the `/plugins/Cartographer2/modules/` folder and restart the server. Each module may add their own commands, permissions and individual folders for configs and data. They may also depend on other plugins, as to ensure full integration. Note that modules are *not* plugins, although it *is* possible to make a jar which functions as a plugin or a module.
 
 ## Cool, so where do I download these?
-Currently, there isn't a public collection available.
+Here are a list of publicly available modules (Message me if you want yours to be added):
 * [EventDisplay](https://github.com/BananaPuncher714/UpdateDisplayModule)
 
 ## I'm a developer. How do I make one of these modules?
