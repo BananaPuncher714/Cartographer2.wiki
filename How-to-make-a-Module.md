@@ -32,3 +32,6 @@ All modules *must* override the `onEnable` method, and *must* have an empty cons
 * `void registerListener( Listener listener )` - Register a `Listener` to listen for events
 * `InputStream getResource( String mrl )` - Get a resource from the jar of the module. You can save it using the [FileUtil.saveToFile()](https://github.com/BananaPuncher714/Cartographer2/blob/38bb39bc5ea14d0255407fe7cfedea4eb4cdb158/io/github/bananapuncher714/cartographer/core/util/FileUtil.java#L31) method.
 * `PluginCommand getCommand( String id )` - Get a `PluginCommand`. This may be an existing command. If none is found, then a new one will be created and registered.
+
+## Examples
+* [EventDisplay](https://github.com/BananaPuncher714/UpdateDisplayModule)
