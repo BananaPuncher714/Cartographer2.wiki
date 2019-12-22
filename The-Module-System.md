@@ -6,7 +6,7 @@ The module system is a way for developers to create "modules", or plugins for Ca
 Currently, there isn't a public collection available.
 
 ## I'm a developer. How do I make one of these modules?
-The page is currently in progress...
+* [How to make a module](https://github.com/BananaPuncher714/Cartographer2/wiki/How-to-make-a-Module)
 
 ## What are the downsides to this module system?
 It isn't a full plugin, so the permissions and commands may not be picked up by other plugins like LuckPerms. Apart from that, there isn't really anything that prevents the module from doing anything a regular plugin can.
