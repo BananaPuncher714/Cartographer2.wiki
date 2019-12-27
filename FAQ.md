@@ -1,3 +1,6 @@
+### Help! Cartographer is causing a lot of lag!
+* Is the `force-load` option turned on by accident in the config? Are you loading and unloading chunks rapidly? If none of those apply, please submit a timings report in the issues tab or give them to BananaPuncher714 directly.
+
 ### Is Cartographer compatible with other map plugins?
 * Yes, in-game minimaps will not affect other map plugins since Cartographer uses only certain map ids.
 
@@ -11,8 +14,13 @@
 * Yes, as long as the kit or vault preserves item NBT data.
 
 ### Why does my minimap show up as black in a lot of spots and have strange coloring?
-* If you are using a version below 1.13.2, you need to change which palette your minimaps use.
+* You may need to change which palette you are using. This can be found in the config of your minimap.
 
+### Where are my minimap saves located?
+* Under `/plugins/Cartographer2/saves/`.
+
+### How do I install modules?
+* Download the corresponding module jar file, then place it in `/plugins/Cartographer2/modules/`.
 ***
 
 **Any unanswered questions? You can ask them [here](https://discord.gg/7mZQDEm)**
