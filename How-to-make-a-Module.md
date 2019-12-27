@@ -1,9 +1,20 @@
+
 # What makes up a module?
-A module is a jar which server owners can put inside their `/plugins/Cartographer2/modules/` folder. It acts as an addon that provides integration with Cartographer2 and can provide new features or add support for other plugins.
+A module is a jar which server owners can put inside their `/plugins/Cartographer2/modules/` folder. It acts as an addon that provides integration with **Cartographer2** and can provide new features or add support for other plugins.
+
 ## File Structure
-A module has a similar structure to a plugin, except instead of the `plugin.yml`, it uses a `module.json`, and instead of having a `JavaPlugin` as an entry point, a module has a `Module`.
+A module is structurally similar to a bukkit plugin.
+```
+CustomModule.jar
+    ├─ your
+    │   └─ package
+    │       └─ here
+    │           └─ MainModule.java
+    └─ module.json
+```
+
 ### module.json
-The module.json contains the name, main, description, version, author, website, and dependencies of a module. The website and dependencies are optional. An example `module.json` looks like this:
+The `module.json` contains the **name**, **main**, **description**, **version**, **author**, **website**, and **dependencies** of a module. The website, description and dependencies are optional. An example `module.json` looks like this:
 ```json
 {
     "name": "EventDisplay",
@@ -16,7 +27,7 @@ The module.json contains the name, main, description, version, author, website, 
     "depend": []
 }
 ```
-You can include a website, and a list of dependencies, much like a regular plugin.yml. The `main` should point to the entry class that extends `Module`.
+The `main` element should point to the entry class that extends `Module`.
 ## Extending the Module
 An example module looks like this:
 ```java
