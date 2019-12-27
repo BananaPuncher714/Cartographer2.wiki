@@ -1,4 +1,5 @@
 # What makes up a module?
+A module is a jar which server owners can put inside their `/plugins/Cartographer2/modules/` folder. It acts as an addon that provides integration with Cartographer2 and can provide new features or add support for other plugins.
 ## File Structure
 A module has a similar structure to a plugin, except instead of the `plugin.yml`, it uses a `module.json`, and instead of having a `JavaPlugin` as an entry point, a module has a `Module`.
 ### module.json
@@ -7,10 +8,10 @@ The module.json contains the name, main, description, version, author, website, 
 {
     "name": "EventDisplay",
     "main": "io.github.bananapuncher714.cartographer2.module.eventdisplay.EventDisplayModule",
-    "description": "Debug BlockPhysicsEvents",
     "version": "1",
     "author": "BananaPuncher714",
 
+    "description": "Debug BlockPhysicsEvents",
     "website": "aaaaahhhhhhh.com",
     "depend": []
 }
