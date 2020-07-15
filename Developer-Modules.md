@@ -50,7 +50,7 @@ public class ExampleModule extends Module {
 }
 ```
 
-It contains [these](https://bananapuncher714.github.io/Cartographer2/io/github/bananapuncher714/cartographer/core/module/Module.html) methods. To access the Cartographer instance, use `Module#getCartographer()`.
+It contains [these](https://bananapuncher714.github.io/Cartographer2/io/github/bananapuncher714/cartographer/core/module/Module.html) methods. To access the Cartographer instance, use `Module#getCartographer()`. If the javadocs don't update, view the source [here](https://github.com/BananaPuncher714/Cartographer2/blob/master/Cartographer2_Main/src/main/java/io/github/bananapuncher714/cartographer/core/module/Module.java).
 
 ---
 
