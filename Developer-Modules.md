@@ -27,13 +27,13 @@ The main class must extend `Module`. Like a plugin, you will want to override `o
 public class ExampleModule extends Module {
   @Override
   public void onEnable() {
-
+    // Do your stuff here, like registering listeners, running tasks, saving files, loading configs and locales.
   }
 
   @Override
   public void onDisable() {
     // Clean up your plugin here.
-    // You don't have to unregister listeners or stop tasks that you started with Module#
+    // You don't have to unregister listeners or stop tasks that you started with Module#registerListener() or Module#runTaskTimer().
   }
 
   @Override
