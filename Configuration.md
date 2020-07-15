@@ -29,12 +29,12 @@ If your server is lagging, and you'd like to decrease Cartographer's effect, you
 
 ### Cartographer Files
 In addition to the config, Cartographer comes with 4 images. The `overlay`, `background`, `missing` and `disabled` images. The overlay appears over the terrain and is generally the top most element of the display. The background is what appears behind the terrain, and can be seen when the chunks are missing. The images should be **128x128** and support image formats `gif`, `png`, `jpg` and `bmp`. If you do not want to have a specific image, you can delete the picture, or replace it with a completely transparent image.  
-**The overlay and background:**
-![Elements](https://i.imgur.com/KGvxypf.png)
-**The missing map**
-![Missing map](https://i.imgur.com/oNJTJUG.png)
-**The disabled map**
-![Disabled map](https://i.imgur.com/6svXSzd.png)
+**The overlay and background:**  
+![Elements](https://i.imgur.com/KGvxypf.png)  
+**The missing map**  
+![Missing map](https://i.imgur.com/oNJTJUG.png)  
+**The disabled map**  
+![Disabled map](https://i.imgur.com/6svXSzd.png)  
 
 ---
 
