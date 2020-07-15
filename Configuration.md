@@ -1,5 +1,6 @@
 The master config contains most of the important options that will help you fine tune performance on your server. The most up to date config can be found [here](https://github.com/BananaPuncher714/Cartographer2/blob/master/Cartographer2_Main/src/main/resources/config.yml).
 
+### Config
 `skip-ids` - A list of map IDs that will not be used as a minimap. You can use this to reserve map ids for other plugins or such.  
 `rotate-by-default` - Whether or not a default player's minimap will rotate so the player is always facing north.  
 `blacklisted-inventories` - A list of inventories that the minimap will not be placeable in by a player, unless opped. Find the latest inventory list [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryType.html). Note that not all the inventories will be available in older versions  .
