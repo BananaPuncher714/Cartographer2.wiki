@@ -1,3 +1,5 @@
+![pig](https://i.imgur.com/YjqN2E1.png)
+
 Modules are addons that provide functionality directly though Cartographer, rather than registering itself as a separate plugin. For more information on how to install them, visit [here](https://github.com/BananaPuncher714/Cartographer2/wiki/Modules).
 
 ### Dependencies
@@ -20,6 +22,33 @@ Like a regular plugin, a module requires a file describing its properties and en
 
 ### Module class
 The main class must extend `Module`. Like a plugin, you will want to override `onEnable` and `onDisable` for module enable and disable. Unlike a plugin, it is highly recommended to properly disable your plugin in the `onDisable` method, since your module may cause issues if you do not clean up when it is disabled or unloaded.
+
+```java
+public class ExampleModule extends Module {
+  @Override
+  public void onEnable() {
+
+  }
+
+  @Override
+  public void onDisable() {
+    // Clean up your plugin here.
+    // You don't have to unregister listeners or stop tasks that you started with Module#
+  }
+
+  @Override
+  public Collection< Locale > getLocales() {
+    // Optional locale system
+    return new ArrayList< Locale >();
+  }
+
+  @Override
+  public SettingState< ? >[] getSettingStates() {
+    // Optional settings to attach to players that persist over server restarts
+    return new SettingState< ? >[ 0 ];
+  }
+}
+```
 
 It contains [these](https://bananapuncher714.github.io/Cartographer2/io/github/bananapuncher714/cartographer/core/module/Module.html) methods. To access the Cartographer instance, use `Module#getCartographer()`.
 
