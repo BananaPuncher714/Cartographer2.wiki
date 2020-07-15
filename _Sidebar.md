@@ -1,4 +1,4 @@
-![Demo](https://i.imgur.com/xy5lr5L.png)
+[![Demo](https://i.imgur.com/xy5lr5L.png)](https://github.com/BananaPuncher714/Cartographer2/wiki)
 **Table of Contents**
 - [FAQ](https://github.com/BananaPuncher714/Cartographer2/wiki/FAQ)
 - [Start for server owners](https://github.com/BananaPuncher714/Cartographer2/wiki/Server-Owner-Start)

@@ -1,15 +1,15 @@
 Locales allow you to edit (almost) any message that gets displayed to the console or player. Every player can use whichever locale they want to, and Cartographer automatically detects the locale they are using whenever they join the server, or change their locale in their settings. By default, Cartographer uses `en_us`.  
   
-All locale files can be found in the `/plugins/Cartographer2/locale/` folder. To regenerate all missing locale files, delete the `/plugins/Cartographer2/locale/README.md` file and reload the plugin, either with `/cartographer reload` or by restarting the server.
+All locale files can be found in the `/plugins/Cartographer2/locale/` folder. To regenerate all missing locale files, delete the `/plugins/Cartographer2/locale/README.md` file and reload the plugin, either with `/cartographer reload` or by restarting the server.  
 
-### Supported locales
+## Supported locales
 - **English (US)** *en_us* (Default)
 - **Pirate Speak** *en_pt*
 
-### How to make a locale file
-To create a custom locale file, copy the default file [here](https://github.com/BananaPuncher714/Cartographer2/blob/master/Cartographer2_Main/src/main/resources/data/locale/en_us.yml). You will need to set the `locale-code` to a code that identifies your locale from others. The messages themselves support a single string, or a string list. They also support PlaceholderAPI, if you have that installed. For color codes, you need to manually copy the section symbol(§) directly. After you change the messages to your liking, drop it in the `/plugins/Cartographer2/locale/` folder and reload the plugin.  
+## How to make a locale file
+To create a custom locale file, copy the default file [here](https://github.com/BananaPuncher714/Cartographer2/blob/master/Cartographer2_Main/src/main/resources/data/locale/en_us.yml). You will need to set the `locale-code` to a code that identifies your locale from others. The messages themselves support a single string, or a string list. They also support PlaceholderAPI, if you have that installed. For color codes, you need to manually copy the section symbol(`§`) directly. After you change the messages to your liking, drop it in the `/plugins/Cartographer2/locale/` folder and reload the plugin.  
   
-If you'd like your locale file to be included with Cartographer, it must contain a translation for every player message. Generally, all command messages can be considered a player message.
+If you'd like your locale file to be included with Cartographer, it must contain a translation for every player message. Generally, all command messages can be considered a player message.  
 
 ---
 
