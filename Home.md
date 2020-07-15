@@ -1,12 +1,33 @@
 # Cartographer 2
-![demo](https://i.imgur.com/2CM2O95.png)
+![Falcon's Rock](https://i.imgur.com/RCkxvQ4.png)
 Welcome to the Cartographer 2 wiki! This will (hopefully) answer any questions you may have or help you with the API.
-Find the official plugin page [here](https://www.spigotmc.org/resources/cartographer-2-1-8-9-1-14-3-the-best-minimap-plugin-for-bukkit.46922/)
+Find the official plugin page [here](https://www.spigotmc.org/resources/46922/)
 
-## For server owners
-* [Basic setup](https://github.com/BananaPuncher714/Cartographer2/wiki/Basic-Setup)
-* [FAQ](https://github.com/BananaPuncher714/Cartographer2/wiki/FAQ)
+## What is this?
+Cartographer2 is the extensive and customizable minimap plugin for Bukkit.
 
-## For developers
-* [Where do I start?](https://github.com/BananaPuncher714/Cartographer2/wiki/Basic-Setup-for-Developers)
-* [How to make a module](https://github.com/BananaPuncher714/Cartographer2/wiki/How-to-make-a-Module)
+## Table of Contents
+- [FAQ](https://github.com/BananaPuncher714/Cartographer2/wiki/FAQ)
+- [Start for server owners](https://github.com/BananaPuncher714/Cartographer2/wiki/Server-Owner-Start)
+  - [Installation](https://github.com/BananaPuncher714/Cartographer2/wiki/Server-Installation)
+  - [Config](https://github.com/BananaPuncher714/Cartographer2/wiki/Configuration)
+  - [Commands](https://github.com/BananaPuncher714/Cartographer2/wiki/Commands)
+  - [Permissions](https://github.com/BananaPuncher714/Cartographer2/wiki/Permissions)
+  - [Minimaps](https://github.com/BananaPuncher714/Cartographer2/wiki/Minimaps)
+  - [Locales](https://github.com/BananaPuncher714/Cartographer2/wiki/Locales)
+  - [Palettes](https://github.com/BananaPuncher714/Cartographer2/wiki/Palettes)
+  - [Settings](https://github.com/BananaPuncher714/Cartographer2/wiki/Settings)
+  - [Modules](https://github.com/BananaPuncher714/Cartographer2/wiki/Modules)
+- [Start for developers](https://github.com/BananaPuncher714/Cartographer2/wiki/Developer-Start)
+  - [Installation](https://github.com/BananaPuncher714/Cartographer2/wiki/Developer-Installation)
+  - [Modules](https://github.com/BananaPuncher714/Cartographer2/wiki/Developer-Modules)
+  - [MapProviders](https://github.com/BananaPuncher714/Cartographer2/wiki/MapProviders)
+  - [Listeners, Schedulers and IO](https://github.com/BananaPuncher714/Cartographer2/wiki/Bukkit-Access)
+  - [Commands](https://github.com/BananaPuncher714/Cartographer2/wiki/Module-Commands)
+  - [Permissions](https://github.com/BananaPuncher714/Cartographer2/wiki/Module-Permissions)
+  - [Locales](https://github.com/BananaPuncher714/Cartographer2/wiki/Module-Locales)
+  - [Events](https://github.com/BananaPuncher714/Cartographer2/wiki/Cartographer-Events)
+
+## Credits
+- `BananaPuncher714` - Creator, Developer, Maintainer
+- `Jetp250` - Developer

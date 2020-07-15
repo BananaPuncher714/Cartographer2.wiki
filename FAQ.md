@@ -1,6 +1,4 @@
-### Help! Cartographer is causing a lot of lag!
-* Is the `force-load` option turned on by accident in the config? Are you loading and unloading chunks rapidly? If none of those apply, please submit a timings report in the issues tab or give them to BananaPuncher714 directly.
-
+## Frequently asked questions about Cartographer2
 ### Is Cartographer compatible with other map plugins?
 * Yes, in-game minimaps will not affect other map plugins since Cartographer uses only certain map ids.
 
@@ -13,14 +11,20 @@
 ### Do minimaps work with kits and other item saving plugins?
 * Yes, as long as the kit or vault preserves item NBT data.
 
-### Why does my minimap show up as black in a lot of spots and have strange coloring?
-* You may need to change which palette you are using. This can be found in the config of your minimap.
+### My server is lagging a lot
+* View the [config](https://github.com/BananaPuncher714/Cartographer2/wiki/Configuration) section for more detail.
 
-### Where are my minimap saves located?
-* Under `/plugins/Cartographer2/saves/`.
+### Why does my minimap show up as black or have incorrect color?
+* You may need to change palettes, since the colors and materials change over time.
+
+### Why can't I access certain cursors like MANSION or TEMPLE?
+* Those cursors came out in Minecraft versions newer than your server version.
+
+### Why does my minimap not show the name under the cursor?
+* That feature came out in Minecraft 1.13
+
+### I'm getting strange errors about Bukkit missing methods
+* Is your server version at the latest patch? Ex. 1.14.4 instead of 1.14.1 or 1.12.2 instead of 1.12
 
 ### How do I install modules?
-* Download the corresponding module jar file, then place it in `/plugins/Cartographer2/modules/`.
-***
-
-**Any unanswered questions? You can ask them [here](https://discord.gg/7mZQDEm)**
+* Add them to the `/plugins/Cartographer2/modules/` folder. View the [modules](https://github.com/BananaPuncher714/Cartographer2/wiki/Modules) section for more detail.
