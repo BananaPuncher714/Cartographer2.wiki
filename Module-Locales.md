@@ -76,7 +76,6 @@ public class ExampleModule extends Module {
     translateAndSend( player, "a.test.key" );
   }
 }
-
 ```
 
 The translated message will not send if it doesn't exist, or is empty. The translate methods also take varargs, if your translated message uses string formatting. Lastly, it will also translate any placeholders if PlaceholderAPI is installed.
