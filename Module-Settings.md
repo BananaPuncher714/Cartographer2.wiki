@@ -4,14 +4,16 @@ Cartographer has an internal system to manage player settings across server rest
 If you're using a module:
 ```java
 public class ExampleModule extends Module {
+  private SettingState setting = SettingStateBoolean.of( "some_setting", false, true );
+
   @Override
   public void onEnable() {
+    registerSettings();
     // Startup stuff
   }
 
   @Override
   public SettingState< ? >[] getSettingStates() {
-    SettingState setting = SettingStateBoolean.of( "some_setting", false, true );
     return new SettingState< ? >[] { setting };
   }
 }
