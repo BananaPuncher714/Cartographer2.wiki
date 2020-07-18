@@ -40,6 +40,13 @@ viewer.setSetting( MapViewer.LOCALE, "en_pt" );
 ### Creating a custom setting
 Your setting must extend [SettingState](https://bananapuncher714.github.io/Cartographer2/io/github/bananapuncher714/cartographer/core/api/setting/SettingState.html). [Here](https://github.com/BananaPuncher714/Cartographer2/blob/master/Cartographer2_Main/src/main/java/io/github/bananapuncher714/cartographer/core/api/setting/SettingStateBoolean.java) is a simple example. You can register it like a regular setting.
 
+### Permissions
+Cartographer automatically sets up the permissions for your settings when you register them, so you don't have to worry about that. It creates these permissions:
+- `cartographer.settings.get.<setting>` - Child of `cartographer.settings.user`
+- `cartographer.settings.set.<setting>` - Child of `cartographer.settings.user`
+- `cartographer.settings.getother.<setting>` - Child of `cartographer.settings.admin`
+- `cartographer.settings.setother.<setting>` - Child of `cartographer.settings.admin`
+
 ---
 
 # **[Next: Events](https://github.com/BananaPuncher714/Cartographer2/wiki/Cartographer-Events)**
