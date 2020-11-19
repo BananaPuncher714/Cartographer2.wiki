@@ -1,4 +1,7 @@
 ## Frequently asked questions about Cartographer2
+### How do I remove/replace the bamboo overlay on the minimap?
+* You need to replace `/plugins/Cartographer2/overlay.gif` with a 128x128 transparent image, or an overlay of your choice.
+
 ### Is Cartographer compatible with other map plugins?
 * Yes, in-game minimaps will not affect other map plugins since Cartographer uses only certain map ids.
 
