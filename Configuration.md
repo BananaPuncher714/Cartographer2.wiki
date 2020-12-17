@@ -7,7 +7,8 @@ The master config contains most of the important options that will help you fine
 - `palette-debug` - If enabled, the server will print out debug information about missing materials, or invalid colors in the console when loading the palettes.  
 - `render-delay` - The delay in ticks for each render of the minimap. A value of 1 means the minimap gets rendered every tick, or 20 times a second. Increasing this value may decrease load on the server.  
 - `tick-limit` - How low the server can get until Cartographer pauses certain functions, like minimap rendering and chunk loading. A value of 18 means Cartographer will keep operating until the tps drops *below* 18.  
-- `block-update-tick-delay` - The delay in ticks between block physics updates. Setting this to 0 or -1 will disable updating whenever a block physics event gets called. Increasing this value may decrease load on the server.  
+- `block-update.tick-delay` - The delay in ticks between block physics updates. Setting this to 0 or -1 will disable updating whenever a block physics event gets called. Increasing this value may decrease load on the server.
+- `block-update.update-amount` - The amount of blocks that get updated per update tick. Setting this to 0 will disable updating whenever a block physics event gets called. Decreasing this value may decrease load on the server.   
 - `prevent-drop` - If enabled, the players will not be able to drop the minimap.  
 - `use-drop-packet` - If enabled, Cartographer will listen to the drop packet, and only prevent dropping the minimap through `Q` and `Ctrl+Q`.  
 - `chunk.update-delay` - Delay in ticks for loading chunks for processing.  
@@ -21,7 +22,8 @@ The master config contains most of the important options that will help you fine
 ### Lag optimization
 If your server is lagging, and you'd like to decrease Cartographer's effect, you can try doing the following:
 - Increase `render-delay` to something like `4` or `5`.
-- Increase `block-update-delay` to `20`, or set it to `0`.
+- Increase `block-update.tick-delay` to `20`, or set it to `0`.
+- Decrease `block-update.update-amount` to `10`, or set it to `0`.
 - Increase `chunk.update-delay` to something higher, like `40`.
 - Set `chunk.force-load` to false if it isn't already.
 - Decrease `chunk.cache-per-update` to something like `10`.
