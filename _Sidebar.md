@@ -1,6 +1,7 @@
 [![Demo](https://i.imgur.com/xy5lr5L.png)](https://github.com/BananaPuncher714/Cartographer2/wiki)
 **Table of Contents**
 - [FAQ](https://github.com/BananaPuncher714/Cartographer2/wiki/FAQ)
+- [Start for players](https://github.com/BananaPuncher714/Cartographer2/wiki/Player-Tutorial)
 - [Start for server owners](https://github.com/BananaPuncher714/Cartographer2/wiki/Server-Owner-Start)
   - [Installation](https://github.com/BananaPuncher714/Cartographer2/wiki/Server-Installation)
   - [Config](https://github.com/BananaPuncher714/Cartographer2/wiki/Configuration)
@@ -11,7 +12,6 @@
   - [Palettes](https://github.com/BananaPuncher714/Cartographer2/wiki/Palettes)
   - [Settings](https://github.com/BananaPuncher714/Cartographer2/wiki/Settings)
   - [Modules](https://github.com/BananaPuncher714/Cartographer2/wiki/Modules)
-- [Start for players](https://github.com/BananaPuncher714/Cartographer2/wiki/Player-Tutorial)
 - [Start for developers](https://github.com/BananaPuncher714/Cartographer2/wiki/Developer-Start)
   - [Installation](https://github.com/BananaPuncher714/Cartographer2/wiki/Developer-Installation)
   - [Modules](https://github.com/BananaPuncher714/Cartographer2/wiki/Developer-Modules)

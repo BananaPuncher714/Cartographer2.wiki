@@ -8,6 +8,7 @@ Cartographer2 is the extensive and customizable minimap plugin for Bukkit.
 
 ## Table of Contents
 - [FAQ](https://github.com/BananaPuncher714/Cartographer2/wiki/FAQ)
+- [Start for players](https://github.com/BananaPuncher714/Cartographer2/wiki/Player-Tutorial)
 - [Start for server owners](https://github.com/BananaPuncher714/Cartographer2/wiki/Server-Owner-Start)
   - [Installation](https://github.com/BananaPuncher714/Cartographer2/wiki/Server-Installation)
   - [Config](https://github.com/BananaPuncher714/Cartographer2/wiki/Configuration)
