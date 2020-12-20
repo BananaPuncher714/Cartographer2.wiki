@@ -39,4 +39,5 @@ Cartographer2 is the extensive and customizable minimap plugin for Bukkit.
 - `Tyeodor` - Translator(de_de)
 - `NotAShelf` - Translator(tr_tr)
 - `Pymad` - Translator(fr_fr)
+- `Bownser` - Translator(es_es)
 - `REjoin` - Supporter
