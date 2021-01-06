@@ -17,7 +17,8 @@ These locales come packaged with Cartographer by default.
 - **Polski** *pl_pl* translated by **Gokuzzo**
 - **Nederlands** *nl_nl* translated by **EnigmaKickz**
 - **Magyar** *hu_hu* translated by **Tarazil**
-- **Filipino** *fil_ph* translated by *Waren Gonzaga*
+- **Filipino** *fil_ph* translated by **Waren Gonzaga**
+- **Русский (Russkiĭ)** *ru_ru* translated by **GEEKY\_\_**
 
 ## How to make a locale file
 To create a custom locale file, copy the default file [here](https://github.com/BananaPuncher714/Cartographer2/blob/master/Cartographer2_Main/src/main/resources/data/locale/en_us.yml). You will need to set the `locale-code` to a code that identifies your locale from others. The messages themselves support a single string, or a string list. They also support PlaceholderAPI, if you have that installed. For color codes, you need to manually copy the section symbol(`§`) directly. If those do not work, then you need to use the sequence `\u00a7` instead. After you change the messages to your liking, drop it in the `/plugins/Cartographer2/locale/` folder and reload the plugin.  
