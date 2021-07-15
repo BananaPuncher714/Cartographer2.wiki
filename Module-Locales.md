@@ -1,59 +1,32 @@
 Modules get access to Cartographer's locale system, and can easily add their own locales. A locale file must follow the format specified [here](https://github.com/BananaPuncher714/Cartographer2/wiki/Locales).
 
-### Parsing locale files
-You can create locales from locale files with [Module#loadLocale(File)](https://bananapuncher714.github.io/Cartographer2/io/github/bananapuncher714/cartographer/core/module/Module.html#loadLocale-java.io.File-) and [Module#loadLocale(InputStream)](https://bananapuncher714.github.io/Cartographer2/io/github/bananapuncher714/cartographer/core/module/Module.html#loadLocale-java.io.InputStream-).
-
+## Getting started
+A basic module that adds different locales might look something like this:
 ```java
-public class ExampleModule extends Module {
+public class ExampleLocaleModule extends Module {
   @Override
   public void onEnable() {
-    InputStream jarResource = getResource( "en_us.yml" )
-    File localeFile = new File( getDataFolder(), "en_us.yml" );
+    // Save locales from jar to file first
+    FileUtil.savetoFile( getResource( "en_us.yml" ), new File( getDataFolder(), "locales/en_us.yml" ), false );
+    FileUtil.savetoFile( getResource( "ru_ru.yml" ), new File( getDataFolder(), "locales/ru_ru.yml" ), false );
 
-    Locale internalLocale = loadLocale( jarResource );
-    Locale externalLocale = loadLocale( localeFile );
-  }
-}
-```
-
-### Registering locales
-Your module must override the [Module#getLocales](https://bananapuncher714.github.io/Cartographer2/io/github/bananapuncher714/cartographer/core/module/Module.html#getLocales--) method. Next, it must call [Module#registerLocales](https://bananapuncher714.github.io/Cartographer2/io/github/bananapuncher714/cartographer/core/module/Module.html#registerLocales--) within its `onEnable`, or whenever you choose to update your locales. Additionally, you should include a default locale, which you can create with [Module#converToDefaultLocale](https://bananapuncher714.github.io/Cartographer2/io/github/bananapuncher714/cartographer/core/module/Module.html#convertToDefaultLocale-io.github.bananapuncher714.cartographer.core.locale.Locale-) which will create a copy, but under the default locale code.
-
-```java
-public class ExampleModule extends Module {
-  @Override
-  public void onEnable() {
-    // Save locales to file before registering locales
-
-    // Register locales
     registerLocales();
 
-    // Additional stuff goes here
+    System.out.println( translate( Bukkit.getConsoleSender(), "test" ) );
   }
 
   @Override
   public Collection< Locale > getLocales() {
-    Set< Locale > locales = new HashSet< Locale >();
-    InputStream jarResource = getResource( "en_us.yml" )
-    File localeFile = new File( getDataFolder(), "en_us.yml" );
-
-    Locale internalLocale = loadLocale( jarResource );
-    Locale externalLocale = loadLocale( localeFile );
-
-    // Add the internal local to the default locales
-    locales.add( converToDefaultLocale( internalLocale ) );
-
-    // Add any additional locales
-    locales.add( externalLocale );
-
+    List< Locale > locales = new ArrayList< Locale >();
+    locales.add( convertToDefaultLocale( loadLocale( getResource( "en_us.yml" ) ) ) );
+    locales.addAll( loadLocale( new File( getDataFolder(), "locales" ) ) );
     return locales;
   }
 }
 ```
 
-### Using locales
-Now that you've registered your locales, you can use [Module#translate](https://bananapuncher714.github.io/Cartographer2/io/github/bananapuncher714/cartographer/core/module/Module.html#translate-org.bukkit.command.CommandSender-java.lang.String-java.lang.Object...-) and [Module#translateAndSend](https://bananapuncher714.github.io/Cartographer2/io/github/bananapuncher714/cartographer/core/module/Module.html#translateAndSend-org.bukkit.command.CommandSender-java.lang.String-java.lang.Object...-) to send translated messages to users.
-
+### Example locale file
+An module locale file follows the same format as a regular Cartographer locale file:
 ```yaml
 name: "English (US)"
 language: "American English"
@@ -64,21 +37,36 @@ messages:
       key: "Hello, world!"
 ```
 
-```java
-public class ExampleModule extends Module {
-  @Override
-  public void onEnable() {
-    // Startup stuff
-  }
+The key to the message would be `a.locale.key`.
 
-  public void doSomething() {
-    Player player;
-    translateAndSend( player, "a.test.key" );
+### Registering locales
+You'll want to save your locale files somewhere that the user can easily edit. Once you have your locales saved, and you're ready to load them, you can call `Module#registerLocales`. You'll need to implement the `getLocales` method as well.
+```java
+  @Override
+  public Collection< Locale > getLocales() {
+    List< Locale > locales = new ArrayList< Locale >();
+    locales.add( convertToDefaultLocale( loadLocale( getResource( "en_us.yml" ) ) ) );
+    locales.addAll( loadLocale( new File( getDataFolder(), "locales" ) ) );
+    return locales;
   }
-}
 ```
 
-The translated message will not send if it doesn't exist, or is empty. The translate methods also take varargs, if your translated message uses string formatting. Lastly, it will also translate any placeholders if PlaceholderAPI is installed.
+First, the default locale file is fetched from the jar with `getResource` and loaded with `Module#loadLocale( InputStream )`. Then, it's changed to match Cartographer's default locale with `convertToDefaultLocale` and added to our collection of locales. Next, we load a directory of our saved locale files with `Module#loadLocale( File )` which returns a collection of the loaded locales.
+
+### Translating messages
+To get a translated message for a `CommandSender`, you can use the `Module#translate( CommandSender, String )` method. To get a translated locale for a specific locale and `CommandSender`, you can use `Module#translate( String, CommandSender, String )`.
+```java
+Player player;
+
+String translatedMessage = translate( player, "key.to.message" );
+String forcedLocaleMessage = translate( "en_us", player, "key.to.message" );
+```
+
+Translated messages automatically parse PlaceholderAPI placeholders, and accepts varargs if your message uses java string formatting.
+```java
+// 'key.to.special.message': "Message to %player_name% is, %s"
+String parsed = translate( player, "key.to.special.message", "Hello, world!" );
+```
 
 ---
 

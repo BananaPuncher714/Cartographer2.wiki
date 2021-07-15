@@ -18,7 +18,7 @@ These locales come packaged with Cartographer by default.
 - **Nederlands** *nl_nl* translated by **EnigmaKickz**
 - **Magyar** *hu_hu* translated by **Tarazil**
 - **Filipino** *fil_ph* translated by **Waren Gonzaga**
-- **Русский (Russkiĭ)** *ru_ru* translated by **GEEKY\_\_**
+- **Русский (Russkiĭ)** *ru_ru* translated by **GEEKY\_\_** and **Vydumka**
 - **한국어** *ko_kr* translated by **RedTrust**
 
 ## How to make a locale file
