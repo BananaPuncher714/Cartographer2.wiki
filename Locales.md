@@ -22,7 +22,7 @@ These locales come packaged with Cartographer by default.
 - **한국어** *ko_kr* translated by **RedTrust**
 - **Portugues** *pt_br* translated by **jeanlorencini**
 - **Romanian (RO)** *ro_ro* translated by **RebelD**
-- **Tiếng Việt (VN)** *vn_vn* translated by **badger_god**
+- **Tiếng Việt (VN)** *vi_vn* translated by **badger_god** and **galaxyvietnam**
 - **Bahasa Indonesia (Indonesia)** *id_id* translated by **Pettersins**
 
 ## How to make a locale file
