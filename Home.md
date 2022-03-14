@@ -56,4 +56,6 @@ Cartographer2 is the extensive and customizable minimap plugin for Bukkit.
 - `guillelego` - Translator(ca_es)
 - `foetkoYTjeW` - Translator(sk_sk)
 - `ひゆ(HIYU)` - Translator(ja_jp)
+- `GMnodo` - Translator(ka_ge)
 - `REjoin` - Supporter
+- `marcelschoen` - Supporter
